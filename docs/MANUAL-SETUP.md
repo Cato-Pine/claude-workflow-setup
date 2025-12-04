@@ -91,8 +91,8 @@ cp /path/to/claude-workflow-setup/commands/hello.md ~/.claude/commands/
 cp /path/to/claude-workflow-setup/commands/bye.md ~/.claude/commands/
 
 # Or download directly:
-curl -o ~/.claude/commands/hello.md https://raw.githubusercontent.com/YOUR_USERNAME/claude-workflow-setup/main/commands/hello.md
-curl -o ~/.claude/commands/bye.md https://raw.githubusercontent.com/YOUR_USERNAME/claude-workflow-setup/main/commands/bye.md
+curl -o ~/.claude/commands/hello.md https://raw.githubusercontent.com/cato-pine/claude-workflow-setup/main/commands/hello.md
+curl -o ~/.claude/commands/bye.md https://raw.githubusercontent.com/cato-pine/claude-workflow-setup/main/commands/bye.md
 ```
 
 ### Windows (PowerShell)
@@ -105,8 +105,8 @@ Copy-Item "C:\path\to\claude-workflow-setup\commands\hello.md" $ClaudeCommands
 Copy-Item "C:\path\to\claude-workflow-setup\commands\bye.md" $ClaudeCommands
 
 # Or download directly:
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/YOUR_USERNAME/claude-workflow-setup/main/commands/hello.md" -OutFile "$ClaudeCommands\hello.md"
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/YOUR_USERNAME/claude-workflow-setup/main/commands/bye.md" -OutFile "$ClaudeCommands\bye.md"
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/cato-pine/claude-workflow-setup/main/commands/hello.md" -OutFile "$ClaudeCommands\hello.md"
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/cato-pine/claude-workflow-setup/main/commands/bye.md" -OutFile "$ClaudeCommands\bye.md"
 ```
 
 ## Step 5: Create Your First Project

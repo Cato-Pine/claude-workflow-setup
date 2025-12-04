@@ -20,14 +20,14 @@ Choose your preferred setup method:
 
 **Linux/Mac:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-workflow-setup.git
+git clone https://github.com/cato-pine/claude-workflow-setup.git
 cd claude-workflow-setup
 ./scripts/setup.sh
 ```
 
 **Windows PowerShell:**
 ```powershell
-git clone https://github.com/YOUR_USERNAME/claude-workflow-setup.git
+git clone https://github.com/cato-pine/claude-workflow-setup.git
 cd claude-workflow-setup
 .\scripts\setup.ps1
 ```
