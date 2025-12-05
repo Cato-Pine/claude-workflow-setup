@@ -36,6 +36,13 @@ This workflow creates **persistent context** through:
 - Great for non-code work
 - Example: Research, planning, writing, brainstorming
 
+**MVP/Startup Projects**
+- Live in your projects folder (like code projects)
+- Enable "AI Co-Founder" mode with autonomous execution
+- Include decision frameworks, metrics tracking, and structured reviews
+- Claude operates more proactively: proposing solutions, executing independently within bounds
+- Example: Startups, MVPs, side projects where you want maximum AI leverage
+
 ### 2. Layered Documentation
 
 Documentation exists at two levels:

@@ -79,15 +79,19 @@ Once user selects a project:
 
 If user mentions a project that doesn't exist:
 
-1. Ask: "Is this a **code project** (needs git, goes in ~/projects/) or a **documentation project** (cloud sync only)?"
+1. Ask: "What type of project is this?"
+   - **Code project** - Standard development (git, ~/projects/)
+   - **Documentation project** - Notes/research only (cloud sync)
+   - **MVP/Startup project** - AI Co-Founder mode with autonomous execution
 
 2. Create the appropriate folder:
-   - Code: `[projects_path]/[project-name]/`
+   - Code/MVP: `[projects_path]/[project-name]/`
    - Docs: `[docs_path]/claude-projects/[project-name]/`
 
 3. Create `CLAUDE-INSTRUCTIONS.md` using the template:
    - Code projects: Use `CLAUDE-INSTRUCTIONS-code.md` template
    - Docs projects: Use `CLAUDE-INSTRUCTIONS-docs.md` template
+   - MVP projects: Use `CLAUDE-INSTRUCTIONS-mvp.md` template
 
 4. For code projects, optionally initialize git:
    ```bash

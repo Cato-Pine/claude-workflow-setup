@@ -13,6 +13,7 @@ This workflow solves the "where did we leave off?" problem when working with Cla
 - **Multi-project support** - Code projects (with git) and documentation-only projects
 - **Development standards** - Consistent coding guidelines (DRY, YAGNI, git conventions, security)
 - **Project template** - Quick-start scaffolding for new projects
+- **MVP mode** - AI Co-Founder template for startups with autonomous execution
 
 ## Quick Start
 
@@ -93,6 +94,12 @@ After setup, you'll have:
 - No git required
 - Great for research, planning, non-code work
 - All files sync via your cloud service
+
+**MVP/Startup Projects** (in `~/projects/`)
+- AI Co-Founder mode with proactive, autonomous execution
+- Decision frameworks, metrics tracking, structured reviews
+- Claude proposes solutions, executes within defined autonomy bounds
+- Perfect for startups and side projects
 
 ## Requirements
 
