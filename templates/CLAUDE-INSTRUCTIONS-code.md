@@ -33,5 +33,8 @@
 ## Notes & Context
 [Any important information, constraints, or decisions that should persist]
 
+## Standards
+Follow the development standards in `~/.claude/DEVELOPMENT-STANDARDS.md`
+
 ## Last Session
 [Date] - [Brief summary of what was done]

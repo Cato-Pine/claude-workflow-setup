@@ -11,6 +11,8 @@ This workflow solves the "where did we leave off?" problem when working with Cla
 - **Layered documentation** - Brief overviews + detailed technical notes
 - **Git integration** - Automatic commit/push reminders
 - **Multi-project support** - Code projects (with git) and documentation-only projects
+- **Development standards** - Consistent coding guidelines (DRY, YAGNI, git conventions, security)
+- **Project template** - Quick-start scaffolding for new projects
 
 ## Quick Start
 

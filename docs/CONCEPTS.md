@@ -110,7 +110,19 @@ This file answers: "Where do I pick up?"
 
 **Updated by:** `/bye` at the end of each session
 
-### 6. Git Integration
+### 6. Development Standards
+
+The workflow includes a `DEVELOPMENT-STANDARDS.md` file that gets installed to `~/.claude/`. This provides consistent guidelines for:
+
+- **Code principles**: DRY, YAGNI, SOLID, Clean Code
+- **Git conventions**: Commit message format, branching strategy
+- **Code style**: Formatting, linting, testing
+- **Security**: Secrets management, input validation
+- **AI guidelines**: How Claude should work with your code
+
+Projects can reference these standards, and Claude will follow them when making changes.
+
+### 7. Git Integration
 
 For code projects, the workflow integrates with git:
 

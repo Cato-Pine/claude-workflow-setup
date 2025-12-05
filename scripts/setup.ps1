@@ -114,6 +114,17 @@ if (Test-Path $ByeSource) {
     Write-Host "[Warning] bye.md not found in repo" -ForegroundColor Yellow
 }
 
+# Install development standards
+$StandardsSource = Join-Path $RepoDir "templates\DEVELOPMENT-STANDARDS.md"
+$ClaudeDir = Join-Path $env:USERPROFILE ".claude"
+
+if (Test-Path $StandardsSource) {
+    Copy-Item $StandardsSource $ClaudeDir -Force
+    Write-Host "[OK] Installed: DEVELOPMENT-STANDARDS.md" -ForegroundColor Green
+} else {
+    Write-Host "[Warning] DEVELOPMENT-STANDARDS.md not found in repo" -ForegroundColor Yellow
+}
+
 # Step 6: Create README in docs folder
 Write-Host ""
 Write-Host "Step 6: Creating Documentation README" -ForegroundColor Yellow

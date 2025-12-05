@@ -111,6 +111,14 @@ else
     echo -e "${YELLOW}Warning: bye.md not found in repo${NC}"
 fi
 
+# Install development standards
+if [ -f "$REPO_DIR/templates/DEVELOPMENT-STANDARDS.md" ]; then
+    cp "$REPO_DIR/templates/DEVELOPMENT-STANDARDS.md" "$HOME/.claude/"
+    echo -e "${GREEN}✓${NC} Installed: DEVELOPMENT-STANDARDS.md"
+else
+    echo -e "${YELLOW}Warning: DEVELOPMENT-STANDARDS.md not found in repo${NC}"
+fi
+
 # Step 6: Create README in docs folder
 echo ""
 echo "Step 6: Creating Documentation README"
